@@ -10,4 +10,6 @@ Pasos que seguí para hacer el TP final integrador de Argentina Programa:
    cd /portfolio-FrontEnd
    ng server
    http://localhost:4200/
-5)
+5) Creo el componente HEADER: ng create component components/header
+6) 
+
