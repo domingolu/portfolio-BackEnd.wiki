@@ -5,5 +5,9 @@ Pasos que seguí para hacer el TP final integrador de Argentina Programa:
 3) Instalo ANGULAR.JS para el FRONTEND, y para esto:
  3.a) instalo Node.js para usar las herramientas CLI y NPM, etc
  3.b) instalo NPM, instalo CLI
-4) creo el proyecto de Angular en la carpeta del proyecto portfolio-FrontEnd: ng new nombre-del-proyecto
+4) creo el proyecto de Angular en la carpeta del proyecto portfolio-FrontEnd: 
+   ng new nombre-del-proyecto
+   cd /portfolio-FrontEnd
+   ng server
+   http://localhost:4200/
 5)
