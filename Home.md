@@ -10,6 +10,7 @@ Pasos que seguí para hacer el TP final integrador de Argentina Programa:
    cd /portfolio-FrontEnd
    ng server
    http://localhost:4200/
-5) Creo el componente HEADER: ng create component components/header
-6) 
+5) Creo el componente HEADER: ng create component components/header, el logo, el banner y el de social media
+6) instalo bootstrap en el proyecto de angular, como dice en esta web https://fbellod.medium.com/como-integrar-el-framework-bootstrap-en-un-proyecto-angular-a5d53fa79e03
+7) 
 
