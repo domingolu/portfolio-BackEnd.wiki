@@ -22,5 +22,6 @@ Pasos que seguí para hacer el TP final integrador de Argentina Programa:
  8.a) instalo librería de las barras de progreso circular: https://bootsoon.github.io/ng-circle-progress/
 9) creo los componentes de proyectos y el footer.
 10) Inicio el proyecto en SPRINGBOOT: start.spring.io
-![imagen](https://user-images.githubusercontent.com/22969039/174908561-98f5e511-0f8d-4701-97d2-1c963cb70d4d.png)
+![imagen](https://user-images.githubusercontent.com/22969039/174911370-0d120055-30d1-4306-8104-0772a1c02291.png)
+
 
