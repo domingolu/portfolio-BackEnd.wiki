@@ -3,17 +3,17 @@ Pasos que seguí para hacer el TP final integrador de Argentina Programa:
 1) creé un repositorio "portfolio-BackEnd" para poner cosas del backend, y otro "portfolio-FrontEnd" para poner las cosas del frontend
 2) los inicialicé como GitFlow con Gitkraken para seguir ese esquema de git, que es el recomendado.
 3) Instalo ANGULAR.JS para el FRONTEND, y para esto:
- > 3.a) instalo Node.js para usar las herramientas CLI y NPM, etc
- > 3.b) instalo NPM, instalo CLI
+  3.a) instalo Node.js para usar las herramientas CLI y NPM, etc
+  3.b) instalo NPM, instalo CLI
 4) creo el proyecto de Angular en la carpeta del proyecto portfolio-FrontEnd: 
-   ng new nombre-del-proyecto
-   cd /portfolio-FrontEnd
-   ng server
-   http://localhost:4200/
+   > ng new nombre-del-proyecto
+   > cd /portfolio-FrontEnd
+   > ng server
+   > http://localhost:4200/
 5) Creo el componente HEADER: ng create component components/header, el logo, el banner y el de social media
 6) instalo bootstrap en el proyecto de angular, como dice en esta web https://fbellod.medium.com/como-integrar-el-framework-bootstrap-en-un-proyecto-angular-a5d53fa79e03
 7) creo los componentes acerca de mi, experiencia laboral y educación
 8) hago el componente de hard and soft skills:
- > 8.a) instalo librería de las barras de progreso circular: https://bootsoon.github.io/ng-circle-progress/
+ 8.a) instalo librería de las barras de progreso circular: https://bootsoon.github.io/ng-circle-progress/
 9) creo los componentes de proyectos y el footer.
 10) Inicio el proyecto en SPRINGBOOT: start.spring.io
