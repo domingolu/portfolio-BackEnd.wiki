@@ -14,5 +14,6 @@ Pasos que seguí para hacer el TP final integrador de Argentina Programa:
 6) instalo bootstrap en el proyecto de angular, como dice en esta web https://fbellod.medium.com/como-integrar-el-framework-bootstrap-en-un-proyecto-angular-a5d53fa79e03
 7) creo los componentes acerca de mi, experiencia laboral y educación
 8) hago el componente de hard and soft skills:
- 8.a) instalo librería de las barras de progreso circular: npm i ng-circle-progress
+ 8.a) instalo librería de las barras de progreso circular: https://bootsoon.github.io/ng-circle-progress/
+ 8.b) 
 
