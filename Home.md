@@ -6,10 +6,10 @@ Pasos que seguí para hacer el TP final integrador de Argentina Programa:
   3.a) instalo Node.js para usar las herramientas CLI y NPM, etc
   3.b) instalo NPM, instalo CLI
 4) creo el proyecto de Angular en la carpeta del proyecto portfolio-FrontEnd: 
-   > ng new nombre-del-proyecto
-   > cd /portfolio-FrontEnd
-   > ng server
-   > http://localhost:4200/
+- ng new nombre-del-proyecto
+- cd /portfolio-FrontEnd
+- ng server
+- http://localhost:4200/
 5) Creo el componente HEADER: ng create component components/header, el logo, el banner y el de social media
 6) instalo bootstrap en el proyecto de angular, como dice en esta web https://fbellod.medium.com/como-integrar-el-framework-bootstrap-en-un-proyecto-angular-a5d53fa79e03
 7) creo los componentes acerca de mi, experiencia laboral y educación
