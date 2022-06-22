@@ -5,6 +5,7 @@ Objetivo del proyecto:
 ![imagen](https://user-images.githubusercontent.com/22969039/174909253-7f065154-1db0-4eab-a240-76984f3d02aa.png)
 
 Pasos que seguí para hacer el TP final integrador de Argentina Programa:
+FRONTEND
 1) creé un repositorio "portfolio-BackEnd" para poner cosas del backend, y otro "portfolio-FrontEnd" para poner las cosas del frontend
 2) los inicialicé como GitFlow con Gitkraken para seguir ese esquema de git, que es el recomendado.
 3) Instalo ANGULAR.JS para el FRONTEND, y para esto:
@@ -21,7 +22,11 @@ Pasos que seguí para hacer el TP final integrador de Argentina Programa:
 8) hago el componente de hard and soft skills:
  8.a) instalo librería de las barras de progreso circular: https://bootsoon.github.io/ng-circle-progress/
 9) creo los componentes de proyectos y el footer.
+
+BACKEND
 10) Inicio el proyecto en SPRINGBOOT: start.spring.io
 ![imagen](https://user-images.githubusercontent.com/22969039/174911370-0d120055-30d1-4306-8104-0772a1c02291.png)
+11) initzializer me generó un zip que descomprimí en la carpeta de portfolio-backend
+12) instalo el Apache Netbeans para programar en java
 
 
