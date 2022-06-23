@@ -26,6 +26,7 @@ FRONTEND
 BACKEND
 10) Inicio el proyecto en SPRINGBOOT: start.spring.io
 ![imagen](https://user-images.githubusercontent.com/22969039/174911370-0d120055-30d1-4306-8104-0772a1c02291.png)
+
 11) initzializer me generó un zip que descomprimí en la carpeta de portfolio-backend
 12) instalo el Apache Netbeans para programar en java y abro el proyecto portfolio-backend en netbeans
 13) configuro el DataSource como dice la web https://www.baeldung.com/spring-boot-failed-to-configure-data-source
