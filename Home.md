@@ -30,7 +30,7 @@ BACKEND
 
 11) initzializer me generó un zip que descomprimí en la carpeta de portfolio-backend
 12) instalo el Apache Netbeans para programar en java y abro el proyecto portfolio-backend en netbeans
-13) configuro el DataSource como dice la web https://www.baeldung.com/spring-boot-failed-to-configure-data-source
+13) configuro el DataSource como dice la web https://www.baeldung.com/spring-boot-failed-to-configure-data-source y ejecuto la aplicación "portfolioAplication.java" que se levanta en localhost:8080
 
 DATABASE
 
