@@ -24,6 +24,7 @@ FRONTEND
 9) creo los componentes de proyectos y el footer.
 
 BACKEND
+
 10) Inicio el proyecto en SPRINGBOOT: start.spring.io
 ![imagen](https://user-images.githubusercontent.com/22969039/174911370-0d120055-30d1-4306-8104-0772a1c02291.png)
 
@@ -32,6 +33,7 @@ BACKEND
 13) configuro el DataSource como dice la web https://www.baeldung.com/spring-boot-failed-to-configure-data-source
 
 DATABASE
+
 14) Creé la base de datos con MySQL Workbench, instalé MySQL Server y le puse user root y password domingo a la conexión. Puse el esquema de la base en la carpeta DB del repositorio portfolio-backend
 15)
 
