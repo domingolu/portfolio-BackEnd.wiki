@@ -30,6 +30,9 @@ BACKEND
 11) initzializer me generó un zip que descomprimí en la carpeta de portfolio-backend
 12) instalo el Apache Netbeans para programar en java y abro el proyecto portfolio-backend en netbeans
 13) configuro el DataSource como dice la web https://www.baeldung.com/spring-boot-failed-to-configure-data-source
-14) 
+
+DATABASE
+14) Creé la base de datos con MySQL Workbench, instalé MySQL Server y le puse user root y password domingo a la conexión. Puse el esquema de la base en la carpeta DB del repositorio portfolio-backend
+15)
 
 
