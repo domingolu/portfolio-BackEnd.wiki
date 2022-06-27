@@ -35,6 +35,7 @@ BACKEND
 DATABASE
 
 14) Creé la base de datos con MySQL Workbench, instalé MySQL Server y le puse user root y password domingo a la conexión. Puse el esquema de la base en la carpeta DB del repositorio portfolio-backend
-15)
+15) creé las clases entidades automáticamente mas o menos como se indica en este video, pero desde netbeans:https://www.youtube.com/watch?v=E3nUbmBP2aI
+16) 
 
 
