@@ -37,8 +37,8 @@ BACKEND
 DATABASE
 
 14) Creé la base de datos con MySQL Workbench, instalé MySQL Server y le puse user root y password domingo a la conexión. Puse el esquema de la base en la carpeta DB del repositorio portfolio-backend
-15) creé las clases entidades automáticamente mas o menos como se indica en este video, pero desde netbeans:https://www.youtube.com/watch?v=E3nUbmBP2aI, tuve que instalar el driver Connector/J de MySQL con el instalador de MySQL community, y agregar la dependencia de Spring Data JPA
-16) Creé las entidades(model) -> repositorio(DAO) -> interface(DTO) -> servicio -> Controlador   --->frontend
-
+15) en netbeans creé las clases entidades automáticamente mas o menos como se indica en este video, pero desde netbeans:https://www.youtube.com/watch?v=E3nUbmBP2aI, tuve que instalar el driver Connector/J de MySQL con el instalador de MySQL community, y agregar la dependencia de Spring Data JPA
+16) en netbeans Creé las entidades(model) -> repositorio(DAO) -> interface(DTO) -> servicio -> Controlador   --->frontend
+17) 
 
 
