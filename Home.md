@@ -28,6 +28,8 @@ FRONTEND
 
 BACKEND
 
+Se ve la arquitectura REST y métodos HTTP GET y POST: Se da de alta un Servidor Web (p.ejemplo Tomcat) y se crean las JSP(formularios web) -> SERVLETS (doPost y doGet) -> Controladora Lógica (con las clases de entidades)-> JPA Controladora Persistencia (con las entidades de la BDD)
+
 10) Inicio el proyecto en SPRINGBOOT: start.spring.io
 ![imagen](https://user-images.githubusercontent.com/22969039/174911370-0d120055-30d1-4306-8104-0772a1c02291.png)
 
