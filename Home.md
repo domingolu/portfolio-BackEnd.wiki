@@ -40,12 +40,11 @@ Se ve la arquitectura REST y métodos HTTP GET y POST: Se da de alta un Servidor
 DATABASE
 
 14) Creé la base de datos con MySQL Workbench, instalé MySQL Server y le puse user root y password domingo a la conexión. Puse el esquema de la base en la carpeta DB del repositorio portfolio-backend
-15) en netbeans creé las clases entidades automáticamente mas o menos como se indica en este video, pero desde netbeans:https://www.youtube.com/watch?v=E3nUbmBP2aI, tuve que instalar el driver Connector/J de MySQL con el instalador de MySQL community, y agregar la dependencia de Spring Data JPA
+15) en netbeans creé las clases entidades automáticamente mas o menos como se indica en este video, pero desde netbeans: hhttps://acodigo.blogspot.com/2017/03/generar-entidades-jpa-con-netbeans.html, tuve que instalar el driver Connector/J de MySQL con el instalador de MySQL community, y agregar la dependencia de Spring Data JPA
 
 JAVA BACKEND SPRINGBOOT
 
-16) en netbeans Creé las entidades(model) -> repositorio(DAO) -> interface(DTO) -> servicio -> Controlador   --->frontend para la entidad Persona
-Las entidades del módulo entity las creé como dice el punto (15)
+16) en netbeans Creé las entidades(model) -> repositorio(DAO) -> interface(DTO) -> servicio -> Controlador   --->frontend para la entidad Persona. Las entidades del módulo entity las creé como dice el punto (15), me ayudé con este tutorial que explica bien el modelo MVC con JPA HIBERNATE y SPRINGBOOT: https://www.youtube.com/playlist?list=PLnNbmcjjevxuNQQWvYETKQx3CoyVf3ezc
 17) hice algunos endponits para Persona
 18) probé los endpoints con Postman
 
