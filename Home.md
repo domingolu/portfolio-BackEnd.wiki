@@ -45,6 +45,7 @@ DATABASE
 JAVA BACKEND SPRINGBOOT
 
 16) en netbeans Creé las entidades(model) -> repositorio(DAO) -> interface(DTO) -> servicio -> Controlador   --->frontend para la entidad Persona
+Las entidades del módulo entity las creé como dice el punto (15)
 17) hice algunos endponits para Persona
 18) probé los endpoints con Postman
 
