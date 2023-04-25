@@ -52,4 +52,9 @@ FRONTEND - LOGIN CON JWT
 
 19) creé dos componentes nuevos en el front: uno login con un formulario, y otro portfolio con todas las las otras etiquetas del portfolio
 20) hice routing con app-routing module
+21) Agregué botón Login en portfolio y función login() para redirigir al login
+
+BACKEND- LOGIN CON JWT
+
+21)
 
