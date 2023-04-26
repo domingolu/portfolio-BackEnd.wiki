@@ -56,5 +56,5 @@ FRONTEND - LOGIN CON JWT
 
 BACKEND- LOGIN CON JWT
 
-21)
+21) agrego dependencias en netbeans en pom.xml: spring-boot-starter-security y jsonwebtoken support for JVM
 
