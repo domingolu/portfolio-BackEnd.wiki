@@ -56,8 +56,8 @@ FRONTEND - LOGIN CON JWT
 
 BACKEND- LOGIN CON JWT
 
-21) sigo las instrucciones de acá https://medium.com/geekculture/implementing-json-web-token-jwt-authentication-using-spring-security-detailed-walkthrough-1ac480a8d970 para hacer el login
+21) sigo las instrucciones de acá https://medium.com/geekculture/implementing-json-web-token-jwt-authentication-using-spring-security-detailed-walkthrough-1ac480a8d970 para hacer el login. 
 
 
-21) agrego dependencias en netbeans en pom.xml: spring-boot-starter-security y jsonwebtoken support for JVM
+21) agrego dependencias en netbeans en pom.xml: spring-boot-starter-security y jsonwebtoken support for JVM. Lugar para buscar dependencias maven https://mvnrepository.com/ 
 
