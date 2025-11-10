@@ -1,10 +1,3 @@
-# Table of Contents
-1. [Objetivo del proyecto](#objetivo-del-proyecto)
-2. [Wireframe](#wireframe)
-3. [Pasos](#pasos)
-    1. [FRONT END](#font-end)
-4. [Cheat Sheets de markdown ](#cheat-sheets-de-markdown )
-
 # Objetivo del proyecto:
 * Hacer un portfolio con el siguiente stack:
 
