@@ -1,4 +1,9 @@
-
+# Table of Contents
+1. [Objetivo del proyecto](#objetivo-del-proyecto)
+2. [Wireframe](#wireframe)
+3. [Pasos](#pasos)
+    1. [FRONT END](#font-end)
+4. [Cheat Sheets de markdown ](#cheat-sheets-de-markdown )
 
 # Objetivo del proyecto:
 * Hacer un portfolio con el siguiente stack:
@@ -6,6 +11,7 @@
 ![imagen](https://user-images.githubusercontent.com/22969039/174909253-7f065154-1db0-4eab-a240-76984f3d02aa.png)
 Otro stack sugerido:
 <img width="535" height="300" alt="imagen" src="https://github.com/user-attachments/assets/2bbf695f-cdc8-4e76-af8a-17514a9010cf" />
+
 # Wireframe
 Plantilla modelo del portfolio a construir:
 
@@ -14,11 +20,12 @@ Plantilla modelo del portfolio a construir:
 # Pasos
 Pasos que seguí para hacer el TP final integrador de Argentina Programa:
 
-## FRONT END
-
 1) creé un repositorio "portfolio-BackEnd" para poner cosas del backend, y otro "portfolio-FrontEnd" para poner las cosas del frontend
 2) los inicialicé como GitFlow con Gitkraken para seguir ese esquema de git, que es el recomendado.
-3) Instalo ANGULAR.JS para el FRONTEND, y para esto:
+
+## FRONT END
+3) Instalo VSC y las siguientes extensiones: Angular Language Service, Live Server, Prettier, Tabnine, vscode-icons
+4) Instalo ANGULAR.JS para el FRONTEND, y para esto:
  - 3.a) instalo Node.js para usar las herramientas CLI y NPM, etc
  - 3.b) instalo NPM, instalo CLI
 4) creo el proyecto de Angular en la carpeta del proyecto portfolio-FrontEnd: 
