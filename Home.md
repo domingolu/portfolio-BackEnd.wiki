@@ -1,9 +1,15 @@
+
+
 # Objetivo del proyecto:
-* Hacer un portfolio con el siguiente stack 
+* Hacer un portfolio con el siguiente stack:
 
 ![imagen](https://user-images.githubusercontent.com/22969039/174909253-7f065154-1db0-4eab-a240-76984f3d02aa.png)
 Otro stack sugerido:
-<img width="1035" height="550" alt="imagen" src="https://github.com/user-attachments/assets/2bbf695f-cdc8-4e76-af8a-17514a9010cf" />
+<img width="535" height="300" alt="imagen" src="https://github.com/user-attachments/assets/2bbf695f-cdc8-4e76-af8a-17514a9010cf" />
+# Wireframe
+Plantilla modelo del portfolio a construir:
+
+<img width="520" height="586" alt="Plantilla - modelo de portfolio" src="https://github.com/user-attachments/assets/4dd8f17f-2d0e-43dd-bd0b-5ab801d9e7bc" />
 
 # Pasos
 Pasos que seguí para hacer el TP final integrador de Argentina Programa:
@@ -62,3 +68,6 @@ Se ve la arquitectura REST y métodos HTTP GET y POST: Se da de alta un Servidor
 
 21) agrego dependencias en netbeans en pom.xml: spring-boot-starter-security y jsonwebtoken support for JVM. Lugar para buscar dependencias maven https://mvnrepository.com/ 
 
+
+# Cheat Sheets de markdown 
+* https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
