@@ -18,6 +18,7 @@ Pasos que seguí para hacer el TP final integrador de Argentina Programa:
 
 ## FRONT END
 3) Instalo VSC y las siguientes extensiones: Angular Language Service, Live Server, Prettier, Tabnine, vscode-icons
+4) instalo bootstrap con CDN (Content Delivery Network) a través de jsDelivr- (también está cómo instalar bootstrap en Angular en el pto 6)
 4) Instalo ANGULAR.JS para el FRONTEND, y para esto:
  - 3.a) instalo Node.js para usar las herramientas CLI y NPM, etc
  - 3.b) instalo NPM, instalo CLI
