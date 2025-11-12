@@ -1,7 +1,7 @@
 # Objetivo del proyecto:
 * Hacer un portfolio con el siguiente stack:
 
-![imagen](https://user-images.githubusercontent.com/22969039/174909253-7f065154-1db0-4eab-a240-76984f3d02aa.png)
+<img width="300" height="200" src="https://user-images.githubusercontent.com/22969039/174909253-7f065154-1db0-4eab-a240-76984f3d02aa.png" />
 Otro stack sugerido:
 <img width="535" height="300" alt="imagen" src="https://github.com/user-attachments/assets/2bbf695f-cdc8-4e76-af8a-17514a9010cf" />
 
